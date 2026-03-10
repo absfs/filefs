@@ -1,0 +1,9 @@
+module github.com/absfs/filefs
+
+go 1.23
+
+require (
+	github.com/absfs/absfs v1.0.0
+	github.com/absfs/fstesting v0.9.1
+	github.com/absfs/inode v1.1.0
+)
